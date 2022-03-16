@@ -1,4 +1,6 @@
 Welcome to the Moonstream Public Wiki.
+## Need help?
+We want to create a helpful and friendly community around Moonstream and Moonstream DAO. If you have any Moonstream related questions, feel free to contact us on Discord or reach out to us on Twitter.
 
 ### Discord
 
