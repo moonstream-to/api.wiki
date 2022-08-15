@@ -1,7 +1,6 @@
 Welcome to the Moonstream Public Wiki.
 
-![moonlogo_darktext](https://user-images.githubusercontent.com/88392948/158611412-bba5e7b9-0706-4301-8fd7-b7debbadaa10.png)
-
+![moonlogo](https://user-images.githubusercontent.com/8016073/184663979-3f55063f-8e41-4ca8-b96e-6302840cd567.png)
 
 ## Need help?
 We want to create a helpful and friendly community around Moonstream and Moonstream DAO. If you have any Moonstream related questions, feel free to contact us on Discord or reach out to us on Twitter.
